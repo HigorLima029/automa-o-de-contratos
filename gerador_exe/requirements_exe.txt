@@ -1,0 +1,6 @@
+pandas>=2.0.0
+openpyxl>=3.1.0
+python-docx>=0.8.11
+docx2pdf>=0.1.8
+num2words>=0.5.12
+pyinstaller>=6.0.0
